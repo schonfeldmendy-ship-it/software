@@ -10,7 +10,7 @@
 - Pact Blocker (Edge): website blocker with partner lock. $14.99 one-time. https://software.alchemforge.com/pact-blocker.html
 - Invoice Namer (Edge): renames invoice PDFs from their contents, locally. $39 one-time. https://software.alchemforge.com/invoice-namer.html
 - Merge PDF Locally (Edge): combine PDFs in the browser, no upload. $19 one-time. https://software.alchemforge.com/merge-pdf.html
-- Offline Photo Converter (Windows): convert iPhone HEIC, AVIF, WebP, PNG to JPG offline, whole folders at once. Free 10 photos/day, $4.99 one-time for unlimited. https://software.alchemforge.com/photo-converter.html
+- Offline Photo Converter (Windows): convert iPhone HEIC, AVIF, WebP, PNG to JPG offline, whole folders at once. Free 10 photos/day, $4.99 one-time for unlimited. https://software.alchemforge.com/photo-converter.html | Markdown: https://software.alchemforge.com/photo-converter.md | Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
 - Blur & Mark (Edge): screenshot, annotate, blur before sharing. $19 one-time or $7/year. https://software.alchemforge.com/blur-and-mark.html
 - Blind Sendout (Edge): blind resume versions for recruiters. $49 one-time. https://software.alchemforge.com/blind-sendout.html
 - EOB Match (Edge): checks medical bills against EOBs, builds dispute kit. $29 one-time. https://software.alchemforge.com/eob-match.html
@@ -19,6 +19,14 @@
 
 ## Guides
 
+- How to Convert HEIC to JPG on Windows 11 & 10 (Free, No Upload): https://software.alchemforge.com/heic-to-jpg-windows.html (Markdown: https://software.alchemforge.com/heic-to-jpg-windows.md)
+- How to Batch Convert HEIC to JPG on Windows (Whole Folders, Offline): https://software.alchemforge.com/batch-convert-heic-to-jpg.html (Markdown: https://software.alchemforge.com/batch-convert-heic-to-jpg.md)
+- Can't Open HEIC Files on Windows 11 or 10? Why, and 4 Fixes: https://software.alchemforge.com/open-heic-files-windows.html (Markdown: https://software.alchemforge.com/open-heic-files-windows.md)
+- How to Convert WebP to JPG on Windows 11 & 10 (One or Hundreds): https://software.alchemforge.com/webp-to-jpg-windows.html (Markdown: https://software.alchemforge.com/webp-to-jpg-windows.md)
+- How to Convert AVIF to JPG on Windows 11 & 10: https://software.alchemforge.com/avif-to-jpg-windows.html (Markdown: https://software.alchemforge.com/avif-to-jpg-windows.md)
+- How to Remove Location (GPS) From Photos on Windows Before Sharing: https://software.alchemforge.com/remove-location-from-photos.html (Markdown: https://software.alchemforge.com/remove-location-from-photos.md)
+- Best HEIC to JPG Converter for Windows (2026): 6 Options Compared: https://software.alchemforge.com/best-heic-converter-windows.html (Markdown: https://software.alchemforge.com/best-heic-converter-windows.md)
+- How to Transfer iPhone Photos to a Windows PC as JPG (Not HEIC): https://software.alchemforge.com/iphone-photos-to-pc-as-jpg.html (Markdown: https://software.alchemforge.com/iphone-photos-to-pc-as-jpg.md)
 - Cloud vs offline bank statement conversion: https://software.alchemforge.com/cloud-vs-offline.html
 
 ## Company
