@@ -65,6 +65,8 @@ Same app. The Microsoft Store version is a free download with the $4.99 unlock b
 
 ## Guides
 
+- [Free online HEIC to JPG converter (runs in the browser, no upload): jpgconverter.app](https://jpgconverter.app/heic-to-jpg)
+
 - [How to Convert HEIC to JPG on Windows 11 & 10 (Free, No Upload)](https://software.alchemforge.com/heic-to-jpg-windows.html)
 - [How to Batch Convert HEIC to JPG on Windows (Whole Folders, Offline)](https://software.alchemforge.com/batch-convert-heic-to-jpg.html)
 - [Can't Open HEIC Files on Windows 11 or 10? Why, and 4 Fixes](https://software.alchemforge.com/open-heic-files-windows.html)
