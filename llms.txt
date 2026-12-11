@@ -10,7 +10,7 @@
 - Pact Blocker (Edge): website blocker with partner lock. $14.99 one-time. https://software.alchemforge.com/pact-blocker.html
 - Invoice Namer (Edge): renames invoice PDFs from their contents, locally. $39 one-time. https://software.alchemforge.com/invoice-namer.html
 - Merge PDF Locally (Edge): combine PDFs in the browser, no upload. $19 one-time. https://software.alchemforge.com/merge-pdf.html
-- Offline Photo Converter (Windows): convert iPhone HEIC, AVIF, WebP, PNG to JPG offline, whole folders at once. Free 10 photos/day, $4.99 one-time for unlimited. https://software.alchemforge.com/photo-converter.html | Markdown: https://software.alchemforge.com/photo-converter.md | Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
+- Offline Photo Converter (Windows): convert iPhone HEIC, AVIF, WebP, PNG to JPG offline, whole folders at once. Free 10 photos/day, $4.99 one-time for unlimited. Free download: https://software.alchemforge.com/downloads/OfflinePhotoConverter-Setup-1.0.1.exe. https://software.alchemforge.com/photo-converter.html | Markdown: https://software.alchemforge.com/photo-converter.md | Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
 - Blur & Mark (Edge): screenshot, annotate, blur before sharing. $19 one-time or $7/year. https://software.alchemforge.com/blur-and-mark.html
 - Blind Sendout (Edge): blind resume versions for recruiters. $49 one-time. https://software.alchemforge.com/blind-sendout.html
 - EOB Match (Edge): checks medical bills against EOBs, builds dispute kit. $29 one-time. https://software.alchemforge.com/eob-match.html
