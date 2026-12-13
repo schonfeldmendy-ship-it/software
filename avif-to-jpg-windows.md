@@ -16,14 +16,14 @@ Windows' Photos app and Paint need a decoder for AV1. Depending on your Windows 
 2. Right-click the .avif file and choose **Open with → Paint**.
 3. Click **File → Save as → JPEG picture** and save.
 
-**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Free 10 photos a day; unlimited is $4.99 one-time.
+**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Your first 20 photos are free; unlimited is $9.99 one-time.
 - Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
 - Direct download: https://alchemforge.gumroad.com/l/offline-photo-converter
 - Details & FAQ: https://software.alchemforge.com/photo-converter.html
 
 ## Method 2: Convert a batch with Offline Photo Converter
 
-Drop AVIF files or a folder into [Offline Photo Converter](https://software.alchemforge.com/photo-converter.html), choose **JPG** and click **Convert**. It has its own AVIF decoder, keeps any photo details stored in the file, and saves the JPGs next to the originals or in a folder you pick. Nothing is uploaded, and it's free for 10 images a day.
+Drop AVIF files or a folder into [Offline Photo Converter](https://software.alchemforge.com/photo-converter.html), choose **JPG** and click **Convert**. It has its own AVIF decoder, keeps any photo details stored in the file, and saves the JPGs next to the originals or in a folder you pick. Nothing is uploaded, and it's free for your first 20 images.
 
 ## Method 3: View it in a browser
 

@@ -16,9 +16,9 @@ Images saved from websites often arrive as .webp files, and many programs, uploa
 
 ## Method 2: Convert many WebP files at once
 
-[Offline Photo Converter](https://software.alchemforge.com/photo-converter.html) converts WebP, along with HEIC, AVIF, PNG, TIFF and more, to JPG, PNG or WebP in batches. Drop in files or a whole folder, choose **JPG** and click **Convert**. Transparent areas are filled with white for JPG. Choose PNG to keep transparency. Everything runs on your PC, and it's free for 10 images a day.
+[Offline Photo Converter](https://software.alchemforge.com/photo-converter.html) converts WebP, along with HEIC, AVIF, PNG, TIFF and more, to JPG, PNG or WebP in batches. Drop in files or a whole folder, choose **JPG** and click **Convert**. Transparent areas are filled with white for JPG. Choose PNG to keep transparency. Everything runs on your PC, and it's free for your first 20 images.
 
-**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Free 10 photos a day; unlimited is $4.99 one-time.
+**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Your first 20 photos are free; unlimited is $9.99 one-time.
 - Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
 - Direct download: https://alchemforge.gumroad.com/l/offline-photo-converter
 - Details & FAQ: https://software.alchemforge.com/photo-converter.html

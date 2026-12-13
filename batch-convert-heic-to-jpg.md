@@ -22,7 +22,7 @@ An iPhone backup or a shared album can hold hundreds of .HEIC files, and convert
 - **Orientation:** photos are turned the right way up.
 - **Running it again:** if you add the same folder later, the JPGs it made last time are skipped instead of being converted twice.
 
-**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Free 10 photos a day; unlimited is $4.99 one-time.
+**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Your first 20 photos are free; unlimited is $9.99 one-time.
 - Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
 - Direct download: https://alchemforge.gumroad.com/l/offline-photo-converter
 - Details & FAQ: https://software.alchemforge.com/photo-converter.html
@@ -48,7 +48,7 @@ See the full [comparison of HEIC converters for Windows](https://software.alchem
 
 ### How many photos can I convert at once?
 
-There's no batch limit in the unlimited version, so you can drop in a whole phone backup. The free version converts 10 photos a day.
+There's no batch limit in the unlimited version, so you can drop in a whole phone backup. The free version converts 20 photos.
 
 ### Does it include subfolders?
 

@@ -6,7 +6,7 @@ There are several good ways to convert iPhone photos on a Windows PC, and severa
 
 > We make Offline Photo Converter, so we're not neutral. Every option below works. Details about other products come from their own websites and download pages as of December 2026; check them for the latest.
 
-**Short answer:** **For a few photos at no cost:** Paint (with Microsoft's extensions) or iMazing Converter. **For right-click conversion at home:** CopyTrans HEIC (free for personal use). **For whole folders with resizing, location removal, more formats and no upload:** Offline Photo Converter, free for 10 photos a day or $4.99 once for unlimited.
+**Short answer:** **For a few photos at no cost:** Paint (with Microsoft's extensions) or iMazing Converter. **For right-click conversion at home:** CopyTrans HEIC (free for personal use). **For whole folders with resizing, location removal, more formats and no upload:** Offline Photo Converter, free for your first 20 photos or $9.99 once for unlimited.
 
 ## Side-by-side comparison
 
@@ -17,7 +17,7 @@ There are several good ways to convert iPhone photos on a Windows PC, and severa
 | CopyTrans HEIC | Free for personal use; business licence | Yes, right-click in File Explorer | No | JPG |
 | Online converters | Usually free with limits | Limited | Yes | Varies |
 | iPhone “Most Compatible” setting | Free | Future photos only | No | JPG |
-| Offline Photo Converter | Free 10 a day; $4.99 once | Yes, folders, subfolders and right-click | No | JPG, PNG, WebP |
+| Offline Photo Converter | 20 free photos; $9.99 once | Yes, folders, subfolders and right-click | No | JPG, PNG, WebP |
 
 ## Each option in a sentence or two
 
@@ -43,9 +43,9 @@ Convenient from any device, but every photo is uploaded to someone else's server
 
 ### Offline Photo Converter
 
-Our app. It converts HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF and JPEG XL to JPG, PNG or WebP, whole folders at a time or by right-click. It keeps the date taken and file dates, converts colours to standard sRGB, can resize for email and remove GPS location, never touches originals, and needs no Microsoft extension. Free for 10 photos a day; unlimited is a one-time $4.99, with no subscription. [See details](https://software.alchemforge.com/photo-converter.html).
+Our app. It converts HEIC, HEIF, AVIF, WebP, PNG, TIFF, BMP, GIF and JPEG XL to JPG, PNG or WebP, whole folders at a time or by right-click. It keeps the date taken and file dates, converts colours to standard sRGB, can resize for email and remove GPS location, never touches originals, and needs no Microsoft extension. Free for your first 20 photos; unlimited is a one-time $9.99, with no subscription. [See details](https://software.alchemforge.com/photo-converter.html).
 
-**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Free 10 photos a day; unlimited is $4.99 one-time.
+**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Your first 20 photos are free; unlimited is $9.99 one-time.
 - Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
 - Direct download: https://alchemforge.gumroad.com/l/offline-photo-converter
 - Details & FAQ: https://software.alchemforge.com/photo-converter.html
@@ -66,7 +66,7 @@ It depends on what you need. For a free, simple HEIC-only converter, iMazing Con
 
 ### Is there a completely free HEIC converter for Windows?
 
-Yes. iMazing Converter is free, CopyTrans HEIC is free for personal use, and Offline Photo Converter converts 10 photos a day for free.
+Yes. iMazing Converter is free, CopyTrans HEIC is free for personal use, and Offline Photo Converter converts 20 photos for free.
 
 ### Are online HEIC converters safe?
 

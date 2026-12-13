@@ -4,7 +4,7 @@ _By Alchemforge Inc. Web version: https://software.alchemforge.com/photo-convert
 
 Turn iPhone HEIC photos into JPGs that open everywhere: one photo or a whole folder at once. Also converts AVIF, WebP, PNG, TIFF, BMP, GIF and JPEG XL to JPG, PNG or WebP. Runs 100% on your PC; photos are never uploaded.
 
-- Price: free for 10 photos a day; unlimited is $4.99 one-time (no subscription)
+- Price: free for your first 20 photos; unlimited is $9.99 one-time (no subscription)
 - Windows 10 (version 1809+) and Windows 11, 64-bit
 - Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
 - Direct download: https://alchemforge.gumroad.com/l/offline-photo-converter
@@ -29,7 +29,7 @@ Yes. The date taken, camera model and other photo info are kept, photos are turn
 
 ### Is it free?
 
-The free version converts 10 photos every day. Unlimited conversions are a $4.99 one-time purchase - no subscription.
+The free version converts 20 photos for free. Unlimited conversions are a $9.99 one-time purchase - no subscription.
 
 ### Which formats does it support?
 
@@ -61,7 +61,7 @@ Click the More options button and tick Remove location. The copies have no GPS c
 
 ### Microsoft Store or direct download: which should I get?
 
-Same app. The Microsoft Store version is a free download with the $4.99 unlock bought in the app through your Microsoft account. The direct download is a $4.99 installer with a license key that works on up to 3 computers.
+Same app. The Microsoft Store version is a free download with the $9.99 unlock bought in the app through your Microsoft account. The direct download is a free installer; a $9.99 license key unlocks unlimited and works on up to 3 computers.
 
 ## Guides
 

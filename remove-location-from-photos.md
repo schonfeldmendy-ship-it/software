@@ -20,7 +20,7 @@ Phone cameras usually save the exact place a photo was taken, as GPS coordinates
 
 This edits the files themselves. It doesn't work for every format; HEIC and PNG often can't be edited this way. The option *Create a copy with all possible properties removed* also deletes the date taken.
 
-**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Free 10 photos a day; unlimited is $4.99 one-time.
+**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Your first 20 photos are free; unlimited is $9.99 one-time.
 - Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
 - Direct download: https://alchemforge.gumroad.com/l/offline-photo-converter
 - Details & FAQ: https://software.alchemforge.com/photo-converter.html

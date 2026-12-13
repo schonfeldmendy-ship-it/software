@@ -24,13 +24,13 @@ For dozens or thousands of photos, a batch converter saves hours. [Offline Photo
 2. Drag photos or an entire folder into the window. Subfolders are included.
 3. Leave **Convert to** on JPG and click **Convert**. JPGs are saved next to the originals, in a *Converted* subfolder, or in any folder you choose.
 
-It keeps the date taken and camera details, turns photos the right way up, converts wide-colour iPhone photos to standard sRGB so colours look right everywhere, can shrink photos for email, and never changes the original files. It's free for 10 photos a day; unlimited is a one-time $4.99.
+It keeps the date taken and camera details, turns photos the right way up, converts wide-colour iPhone photos to standard sRGB so colours look right everywhere, can shrink photos for email, and never changes the original files. It's free for your first 20 photos; unlimited is a one-time $9.99.
 
 ### Right-click shortcut
 
 Select photos in File Explorer, right-click and choose **Convert to JPG**. On Windows 11 it's under **Show more options**.
 
-**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Free 10 photos a day; unlimited is $4.99 one-time.
+**Offline Photo Converter** (Windows 10 and 11): HEIC, AVIF, WebP, PNG and more to JPG, PNG or WebP. Whole folders at once, or right-click "Convert to JPG". Keeps the date taken, never touches your originals, and runs 100% on your PC. Your first 20 photos are free; unlimited is $9.99 one-time.
 - Microsoft Store: https://apps.microsoft.com/detail/9MSS1XK1V06N
 - Direct download: https://alchemforge.gumroad.com/l/offline-photo-converter
 - Details & FAQ: https://software.alchemforge.com/photo-converter.html
@@ -76,7 +76,7 @@ No. Renaming changes the label, not the contents. Most programs will refuse to o
 
 ### Is there a free HEIC to JPG converter for Windows 11?
 
-Yes. Paint can save single photos as JPG once Microsoft's extensions are installed. iMazing Converter is free, and CopyTrans HEIC is free for personal use. Offline Photo Converter converts 10 photos a day for free, and unlimited is a one-time $4.99.
+Yes. Paint can save single photos as JPG once Microsoft's extensions are installed. iMazing Converter is free, and CopyTrans HEIC is free for personal use. Offline Photo Converter converts 20 photos for free, and unlimited is a one-time $9.99.
 
 ### Will the date taken be kept?
 
