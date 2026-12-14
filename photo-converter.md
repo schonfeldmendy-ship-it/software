@@ -77,3 +77,7 @@ Same app. The Microsoft Store version is a free download with the $9.99 unlock b
 - [How to Transfer iPhone Photos to a Windows PC as JPG (Not HEIC)](https://software.alchemforge.com/iphone-photos-to-pc-as-jpg.html)
 
 Contact: mendy@alchemforge.com
+
+## Languages
+
+The app is available in 13 languages and picks your Windows display language automatically: English, Japanese, Spanish, German, French, Simplified Chinese, Traditional Chinese, Brazilian Portuguese, Italian, Korean, Dutch, Polish and Turkish. Translated pages: https://jpgconverter.app/ja/windows-app, https://jpgconverter.app/es/windows-app, https://jpgconverter.app/de/windows-app, https://jpgconverter.app/fr/windows-app, https://jpgconverter.app/zh-hans/windows-app, https://jpgconverter.app/zh-hant/windows-app, https://jpgconverter.app/pt-br/windows-app, https://jpgconverter.app/it/windows-app, https://jpgconverter.app/ko/windows-app, https://jpgconverter.app/nl/windows-app, https://jpgconverter.app/pl/windows-app, https://jpgconverter.app/tr/windows-app.
